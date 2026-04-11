@@ -1,9 +1,10 @@
 class URL:
 
-    CREATE_COURIER = 'https://qa-scooter.praktikum-services.ru/api/v1/courier'
-    LOGIN_COURIER = 'https://qa-scooter.praktikum-services.ru/api/v1/courier/login'
-    DELETE_COURIER = 'https://qa-scooter.praktikum-services.ru/api/v1/courier/{id}'
-    ORDER_URL = 'https://qa-scooter.praktikum-services.ru/api/v1/orders'
+    BASE_URL = 'https://qa-scooter.praktikum-services.ru/'
+    CREATE_COURIER = 'api/v1/courier'
+    LOGIN_COURIER = 'api/v1/courier/login'
+    DELETE_COURIER = 'api/v1/courier/{id}'
+    ORDER_URL = 'api/v1/orders'
 
 
 class OrderData:
@@ -56,4 +57,10 @@ class OrderData:
     }
 
     ALL_ORDERS = [ORDER_BLACK, ORDER_GREY, ORDER_GREY_BLACK, ORDER_NO_COLOR]
+
+class AnswerMessage:
     
+    NO_DATA_LOG = "Недостаточно данных для входа"
+    NO_DATA_CREATE = "Недостаточно данных для создания учетной записи"
+    EX_LOGIN = "Этот логин уже используется. Попробуйте другой."
+    NOT_FOUND = "Учетная запись не найдена"

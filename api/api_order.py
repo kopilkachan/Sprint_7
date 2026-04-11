@@ -1,17 +1,14 @@
 import requests
 from data import URL
-from data import OrderData
+import allure
 
 
 class OrderApi:
 
     @staticmethod
     def create_order(order_data):
-        response = requests.post(URL.ORDER_URL, json=order_data)
-        return response
+        return requests.post(URL.BASE_URL + URL.ORDER_URL, json=order_data)
     
     @staticmethod
     def get_order_body_list():
-        response = requests.get(URL.ORDER_URL)
-        return response 
-    
+        return requests.get(URL.BASE_URL + URL.ORDER_URL)
